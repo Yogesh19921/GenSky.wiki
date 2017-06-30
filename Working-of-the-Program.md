@@ -10,7 +10,8 @@ D.R. = (No of correct predictions/ No to total exemplars in the data subset) x 1
 The instruction consists of 4 components which are as follows:
 1. **Mode** : Its value can be 0 or 1. 0 represents getting input from general purpose register, and 1 represents getting input from feature.
 2. **Target** : Its value is in the range (0, number of registers - 1), which in this case is (0,1). Here 0 represents R0 and 1 represents R1.   
-3. **Operator** : It consists of basic arithmetic operators (+, - , / , X ). Now since the GP only accepts numerical values, they have been mapped 
+3. **Operator** : It consists of basic arithmetic operators (+, - , / , X ). Now since the GP only accepts numerical values, they have been mapped   
+
     '+' : 0  
     '-' : 1  
     '/' : 2  
