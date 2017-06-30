@@ -13,4 +13,7 @@ It works in the following steps:
 8. Chose the best individual from GP after training.
 9. Get the score of best individual on train dataset.
 
+### Working of the Genetic Program in 3 stages
+
+
 ![picture alt](http://i.imgur.com/mgjQpl8.png)
