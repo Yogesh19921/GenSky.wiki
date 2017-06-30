@@ -11,10 +11,10 @@ The instruction consists of 4 components which are as follows:
 1. **Mode** : Its value can be 0 or 1. 0 represents getting input from general purpose register, and 1 represents getting input from feature.
 2. **Target** : Its value is in the range (0, number of registers - 1), which in this case is (0,1). Here 0 represents R0 and 1 represents R1.   
 3. **Operator** : It consists of basic arithmetic operators (+, - , / , X ). Now since the GP only accepts numerical values, they have been mapped 
-+ : 0  
-- : 1  
-/ : 2  
-X: 3  
+    + : 0  
+    - : 1  
+    / : 2  
+    X: 3  
 4. **Source/IP** : This depicts where the instruction is coming from. The range for this variable has been set between 0 and 255. This number is usually used after being operated on by mod operator. 
 For eg:
 If Instructions are 
@@ -26,14 +26,12 @@ And, if the dataset is
 X0    X1   Y
 12    10   0
 
-For first instruction,
+For first instruction,  
 R[1] = R[1] + R[(24%2)]  
-
 R[1]= R[1]  + 0 …(Since default value of all registers is 0)  
 
-For Second instruction
+For Second instruction  
 R[0] = R[0] - input[36%2]  
-
 R[0] =R[0] - 12  
 
 Every instruction generated is random- mode, target, opcode, source/ip all are randomly generated within their specified range.
