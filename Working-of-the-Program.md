@@ -19,13 +19,16 @@ The instruction consists of 4 components which are as follows:
 4. **Source/IP** : This depicts where the instruction is coming from. The range for this variable has been set between 0 and 255. This number is usually used after being operated on by mod operator. 
 For eg:
 If Instructions are   
-Mode   Target  Operator  Source/ip  
-0       1       1          24  
-1       0       2          36  
+| Mode        | Target        | Operator  | Source/ip |
+| ----------- |:-------------:| -----    :| --------: |
+| 0           | 1             | 1         | 24        |
+| 1           | 0             | 2         | 36        |
+
 
 And, if the dataset is	  
-X0    X1   Y  
-12    10   0  
+|X0   | X1  | Y  |
+|----:|----:|---:|
+|12   | 10  | 0  |
 
 For first instruction,  
 R[1] = R[1] + R[(24%2)]  
