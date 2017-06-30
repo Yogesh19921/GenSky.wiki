@@ -21,7 +21,7 @@ For eg:
 If Instructions are   
 
  {| 
-| Mode        | Target        | Operator  | Source/ip |
+  | Mode        | Target        | Operator  | Source/ip |
   | 0           | 1             | 1         | 24        |
   | 1           | 0             | 2         | 36        |
 |}
