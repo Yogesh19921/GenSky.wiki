@@ -12,3 +12,5 @@ It works in the following steps:
 7. Repeat 4 and 5 until done with train dataset.
 8. Chose the best individual from GP after training.
 9. Get the score of best individual on train dataset.
+
+![picture alt](http://i.imgur.com/mgjQpl8.png)
