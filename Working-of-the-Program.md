@@ -26,8 +26,8 @@ If Instructions are
  
 
 And, if the dataset is	  
+
 |X0   | X1  | Y  |
-|----:|----:|---:|
 |12   | 10  | 0  |
 
 For first instruction,  
